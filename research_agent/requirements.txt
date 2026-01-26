@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langgraph
+streamlit
+duckduckgo-search
+wikipedia
+beautifulsoup4
+python-dotenv
+langchain-anthropic
+langchain-openai
+tiktoken
+pandas
+requests
