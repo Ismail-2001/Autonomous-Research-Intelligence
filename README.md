@@ -1,17 +1,15 @@
-<div align="center">
-
 # 🧠 InsightEngine AI
 ### Autonomous Research Agent — From Question to Executive Report in One Click
 
-<br/>
-
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![LangGraph](https://img.shields.io/badge/LangGraph-State_Machine-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://langchain-ai.github.io/langgraph/)
-[![DeepSeek V3](https://img.shields.io/badge/DeepSeek_V3-Primary_LLM-6366F1?style=for-the-badge)](https://deepseek.com)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Premium_UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
-[![DuckDuckGo](https://img.shields.io/badge/DuckDuckGo-Search_API-DE5833?style=for-the-badge&logo=duckduckgo&logoColor=white)](https://duckduckgo.com)
-[![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup4-Web_Scraper-43B02A?style=for-the-badge)](https://beautiful-soup-4.readthedocs.io)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](./LICENSE)
+<p align="center">
+  <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://langchain-ai.github.io/langgraph/"><img src="https://img.shields.io/badge/LangGraph-State_Machine-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"></a>
+  <a href="https://deepseek.com"><img src="https://img.shields.io/badge/DeepSeek_V3-Primary_LLM-6366F1?style=for-the-badge" alt="DeepSeek"></a>
+  <a href="https://streamlit.io"><img src="https://img.shields.io/badge/Streamlit-Premium_UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"></a>
+  <a href="https://duckduckgo.com"><img src="https://img.shields.io/badge/DuckDuckGo-Search_API-DE5833?style=for-the-badge&logo=duckduckgo&logoColor=white" alt="DuckDuckGo"></a>
+  <a href="https://beautiful-soup-4.readthedocs.io"><img src="https://img.shields.io/badge/BeautifulSoup4-Web_Scraper-43B02A?style=for-the-badge" alt="BeautifulSoup"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License"></a>
+</p>
 
 <br/>
 
@@ -22,8 +20,6 @@
 [**✨ Features**](#-key-features) · [**🏗️ Architecture**](#-architecture) · [**🚀 Setup**](#-getting-started) · [**📄 Sample Output**](#-output-format)
 
 ---
-
-</div>
 
 ## 📌 The Research Problem
 
@@ -505,5 +501,3 @@ Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for details.
 Built with ❤️ by [Ismail Sajid](https://github.com/Ismail-2001)
 
 </div>
-   
- 
